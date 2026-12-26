@@ -1,4 +1,6 @@
-🚀 Sobre mim:
+🚀 Sobre mim :
+
+🎯3 anos de curso Técnico em Análise e Desenvolvimento de Sistemas;
 
 🎓 Bacharelado em Ciência da Computação no IFCE Tianguá (conclusão em 2028);
 
